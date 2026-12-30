@@ -11,7 +11,7 @@
       pname = "curseforge";
       version = "1.325.0-41594.41594";
       url = "https://curseforge.overwolf.com/downloads/curseforge-latest-linux.AppImage";
-      sha256 = "0dzg2sjswk4dxi39qfvcv598vg6b50f3v3gg35x2lmwvjrf6r6mw";
+      sha256 = "a463a95d78c1579cdb731a80eab08247ddfa885bc3cd5f987fb2b143f3059e88";
       desktopEntry = {
         name = "CurseForge";
         comment = "CurseForge desktop app";
