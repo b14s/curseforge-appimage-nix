@@ -18,7 +18,7 @@
     exec = "${pname} %u";
     terminal = false;
     categories = desktopEntry.categories;
-    mimeType = [ "x-scheme-handler/cfauth" ];
+    mimeTypes = [ "x-scheme-handler/cfauth" ];
   };
 
   appimageRunCustom = pkgs.appimage-run.override {
